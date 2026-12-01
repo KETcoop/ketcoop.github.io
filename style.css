@@ -376,7 +376,7 @@ footer .legal{margin-top:6px;font-size:11.5px;color:var(--steel);border-top:1px 
   font-weight:700;font-size:14px;line-height:1.45;color:var(--navy);}
 .split-hero .badge em{font-style:normal;color:var(--amber-deep);}
 /* 시민에너지신문 배너 (261201) — 위 .split-hero와 같은 폭 */
-.cen-banner{max-width:calc(1000px - 56px);margin:-28px auto 0;display:grid;grid-template-columns:auto 1fr auto;gap:28px;align-items:center;
+.cen-banner{max-width:calc(1000px - 56px);margin:-52px auto 0;display:grid;grid-template-columns:auto 1fr auto;gap:28px;align-items:center;
   padding:22px 28px;background:linear-gradient(90deg,#f3f1f8,#fff 45%);border:1px solid #e3e1ea;border-radius:14px;box-shadow:0 4px 14px rgba(55,42,79,.07);}
 .cen-banner a{text-decoration:none;}
 .cen-brand{display:flex;align-items:center;gap:14px;color:#1b1b1b;}
@@ -384,9 +384,11 @@ footer .legal{margin-top:6px;font-size:11.5px;color:var(--steel);border-top:1px 
 .cen-brand strong{display:block;font-size:22px;font-weight:900;letter-spacing:-.5px;line-height:1.2;}
 .cen-brand small{display:block;font-size:12.5px;color:#8a8a93;margin-top:4px;}
 .cen-news{list-style:none;margin:0;padding:0 0 0 24px;border-left:1px solid #e3e1ea;min-width:0;}
-.cen-news li{display:flex;gap:10px;align-items:baseline;padding:4px 0;font-size:14px;min-width:0;}
-.cen-news .d{flex:none;font-size:12px;font-weight:700;color:#0083bf;}
-.cen-news a{color:#2b2b33;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;}
+.cen-news li{display:flex;align-items:baseline;padding:5px 0;font-size:15.5px;font-weight:600;min-width:0;}
+.cen-news .d{display:none;}
+.cen-news li::before{content:"";flex:none;width:6px;height:6px;border-radius:50%;background:#0083bf;margin-right:10px;transform:translateY(-2px);}
+.cen-banner + script + .home-grid{padding-top:28px;}
+.cen-news a{color:#1b1b1b;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;}
 .cen-news a:hover{color:#0083bf;}
 .cen-go{display:inline-block;padding:12px 20px;border-radius:999px;background:#372a4f;color:#fff !important;font-weight:700;font-size:14px;white-space:nowrap;}
 .cen-go:hover{background:#0083bf;}
