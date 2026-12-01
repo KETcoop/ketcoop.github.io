@@ -60,6 +60,26 @@
   <div class="badge"><span><em>에너지</em><br>협동사회의<br>시작</span></div>
 </section>
 
+<!-- 시민에너지신문 배너 (261201) -->
+<section class="cen-banner">
+  <a class="cen-brand" href="https://citizenenergynews.com/?utm_source=ketcoop&amp;utm_medium=banner" target="_blank" rel="noopener">
+    <img src="https://citizenenergynews.com/logo-mark.png" alt="시민에너지신문 로고" width="64" height="64" loading="lazy">
+    <span><strong>시민에너지신문</strong><small>우리 손으로 만드는 에너지전환 현장 소식</small></span>
+  </a>
+  <ul class="cen-news" id="cen-news">
+    <li><a href="https://citizenenergynews.com/?utm_source=ketcoop&amp;utm_medium=banner" target="_blank" rel="noopener">햇빛소득마을·시민참여 재생에너지 소식을 매일 전합니다</a></li>
+  </ul>
+  <a class="cen-go" href="https://citizenenergynews.com/?utm_source=ketcoop&amp;utm_medium=banner" target="_blank" rel="noopener">신문 보러 가기 →</a>
+</section>
+<script>
+(function(){var U='https://citizenenergynews.com/',Q='?utm_source=ketcoop&utm_medium=banner';
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+fetch(U+'search.json').then(function(r){return r.json()}).then(function(a){var h='',c=0;
+for(var i=0;i<a.length&&c<3;i++){var t=a[i].t&&a[i].t.ko;if(!t)continue;
+h+='<li><span class="d">'+esc((a[i].d||'').slice(5).replace('-','.'))+'</span><a href="'+U+'a/'+encodeURIComponent(a[i].i)+'/'+Q+'" target="_blank" rel="noopener">'+esc(t)+'</a></li>';c++;}
+if(h)document.getElementById('cen-news').innerHTML=h;}).catch(function(){});})();
+</script>
+
 <div class="home-grid">
   <div>
     <div class="tabs">

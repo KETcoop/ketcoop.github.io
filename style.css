@@ -375,6 +375,26 @@ footer .legal{margin-top:6px;font-size:11.5px;color:var(--steel);border-top:1px 
   box-shadow:0 0 0 8px rgba(255,255,255,.25),0 8px 24px rgba(0,0,0,.2);display:flex;align-items:center;justify-content:center;text-align:center;
   font-weight:700;font-size:14px;line-height:1.45;color:var(--navy);}
 .split-hero .badge em{font-style:normal;color:var(--amber-deep);}
+/* 시민에너지신문 배너 (261201) — 위 .split-hero와 같은 폭 */
+.cen-banner{max-width:calc(1000px - 56px);margin:48px auto 0;display:grid;grid-template-columns:auto 1fr auto;gap:28px;align-items:center;
+  padding:22px 28px;background:linear-gradient(90deg,#f3f1f8,#fff 45%);border:1px solid #e3e1ea;border-radius:14px;box-shadow:0 4px 14px rgba(55,42,79,.07);}
+.cen-banner a{text-decoration:none;}
+.cen-brand{display:flex;align-items:center;gap:14px;color:#1b1b1b;}
+.cen-brand img{width:64px;height:64px;flex:none;}
+.cen-brand strong{display:block;font-size:22px;font-weight:900;letter-spacing:-.5px;line-height:1.2;}
+.cen-brand small{display:block;font-size:12.5px;color:#8a8a93;margin-top:4px;}
+.cen-news{list-style:none;margin:0;padding:0 0 0 24px;border-left:1px solid #e3e1ea;min-width:0;}
+.cen-news li{display:flex;gap:10px;align-items:baseline;padding:4px 0;font-size:14px;min-width:0;}
+.cen-news .d{flex:none;font-size:12px;font-weight:700;color:#0083bf;}
+.cen-news a{color:#2b2b33;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;}
+.cen-news a:hover{color:#0083bf;}
+.cen-go{display:inline-block;padding:12px 20px;border-radius:999px;background:#372a4f;color:#fff !important;font-weight:700;font-size:14px;white-space:nowrap;}
+.cen-go:hover{background:#0083bf;}
+@media (max-width:760px){
+  .cen-banner{grid-template-columns:1fr;gap:14px;margin:28px 16px 0;padding:18px;}
+  .cen-news{padding:12px 0 0;border-left:0;border-top:1px solid #e3e1ea;}
+  .cen-go{text-align:center;}
+}
 .home-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;max-width:1000px;margin:0 auto;padding:48px 28px;}
 .tabs{display:flex;gap:6px;justify-content:center;margin-bottom:14px;}
 .tabs button{border:1px solid var(--steel-line);background:var(--panel);padding:7px 14px;border-radius:4px;font-size:13px;cursor:pointer;font-family:inherit;}
